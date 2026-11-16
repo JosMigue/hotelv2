@@ -1,0 +1,112 @@
+[
+    {
+        "id": "jr-suite",
+        "seo_tags": "Junior Suite, Sea View, King size Bed, Jacuzzi",
+        "name": "Jr Suite",
+        "price": "$2020 per night",
+        "featured_image":
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+        "alt": "Aurelia Suite",
+        "properties": {
+            "max_occupancy": 2,
+            "min_stay": 2,
+            "rooms": 1,
+            "bathrooms": 1,
+            "cancellation_policy":
+                "Free cancellation within 48 hours of booking. Full refund if canceled at least 7 days before check-in.",
+            "refund_policy":
+                "Full refund if canceled at least 7 days before check-in. 50% refund if canceled between 3-6 days before check-in. No refund if canceled within 48 hours of check-in.",
+            "bed_type": "King",
+            "allowed_pets": "No",
+            "room_size": "750 sq ft",
+            "view": "Sea",
+            "bathroom": "Bathroom with rain shower",
+            "amenities": [
+                "Soap and shampoo provided",
+                "Towels and bathrobes",
+                "Jacuzzi bathtub",
+                "A/C",
+                "High-speed Wi-Fi and smart TV"
+            ]
+        },
+        "featured": true,
+        "gallery": [
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80"
+        ]
+    },
+    {
+        "id": "garden-deluxe",
+        "seo_tags": "Deluxe Room, Garden View, Standard Room",
+        "name": "Garden Deluxe",
+        "price": "$220 per night",
+        "featured_image":
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+        "alt": "Garden Deluxe Room",
+        "properties": {
+            "max_occupancy": 2,
+            "min_stay": 1,
+            "rooms": 1,
+            "bathrooms": 1,
+            "cancellation_policy":
+                "Free cancellation up to 24 hours before check-in.",
+            "refund_policy":
+                "Full refund if canceled at least 24 hours before check-in. No refund for same-day cancellations.",
+            "bed_type": "Queen",
+            "allowed_pets": "Yes",
+            "room_size": "420 sq ft",
+            "view": "Garden",
+            "bathroom": "Rainfall shower",
+            "amenities": [
+                "Private garden terrace",
+                "Rainfall shower",
+                "Nespresso machine",
+                "High-speed Wi-Fi and smart TV"
+            ]
+        },
+        "featured": true,
+        "gallery": [
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+            "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&q=80"
+        ]
+    },
+    {
+        "id": "volcano-junior-suite",
+        "seo_tags": "Junior Suite, Volcano View, Signature Room",
+        "name": "Volcano Junior Suite",
+        "price": "$320 per night",
+        "featured_image":
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
+        "alt": "Volcano Junior Suite",
+        "properties": {
+            "max_occupancy": 3,
+            "min_stay": 2,
+            "rooms": 1,
+            "bathrooms": 1,
+            "cancellation_policy":
+                "Free cancellation within 48 hours of booking.",
+            "refund_policy":
+                "Full refund if canceled at least 5 days before check-in. No refund after that.",
+            "bed_type": "King",
+            "allowed_pets": "No",
+            "room_size": "580 sq ft",
+            "view": "Volcano & City",
+            "bathroom": "Double vanity with walk-in shower",
+            "amenities": [
+                "Floor-to-ceiling volcano view windows",
+                "Double vanity bathroom",
+                "Curated minibar",
+                "High-speed Wi-Fi and smart TV"
+            ]
+        },
+        "gallery": [
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
+            "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&q=80",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80"
+        ]
+    }
+]

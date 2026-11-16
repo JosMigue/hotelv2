@@ -1,0 +1,101 @@
+{
+    "hotel_name": "Hotel Hacienda Trinidad",
+    "slogan": "Cuidamos de ti  y de la naturaleza, desde 1924",
+    "main_info": {
+        "location": "Av. Madero 120, Centro\nColima, Col. 28000, México",
+        "email": "info@grandaurelia.com",
+        "phone": "+52 312 000 0000",
+        "established": "1924",
+        "rating": "5★"
+    },
+    "nav_links": [
+        { "label": "Home",    "href": "#home"    },
+        { "label": "Rooms",   "href": "#rooms"   },
+        { "label": "Amenities","href": "#amenities"},
+        { "label": "Gallery",  "href": "#gallery"  },
+        { "label": "Contact",  "href": "#contact"  }
+    ],
+    "hero": {
+        "img": "https://1drv.ms/i/c/93be31b822aa7ffb/IQRq7HrsmN2wSpX_roEfnOuwAaQcbpU3SsTdidGxuPkaZVg?w=1400&q=80",
+        "alt": "Hotel Exterior"
+    },
+    "featured_rooms": [
+        {
+            "tag": "Signature Suite",
+            "name": "The Aurelia Suite",
+            "price": "$480",
+            "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+            "alt": "Aurelia Suite"
+        },
+        {
+            "tag": "Deluxe Room",
+            "name": "Garden Deluxe",
+            "price": "$220",
+            "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80",
+            "alt": "Garden Deluxe Room"
+        }
+    ],
+    "amenities": [
+        {
+            "icon": "🍽",
+            "name": "Restaurante",
+            "desc": "Menus basado en ingredientes locales, disfruta de una experiencia culinaria única."
+        },
+        {
+            "icon": "🌿",
+            "name": "Area Exclusiva para clientes",
+            "desc": "Acceso a playas privadas y jardines botánicos, para una experiencia de relajación total."
+        },
+        {
+            "icon": "🏊",
+            "name": "Alberca",
+            "desc": "Alberca al aire libre con servicio de bar y área de descanso, ideal para disfrutar del sol."
+        },
+        {
+            "icon": "🚗",
+            "name": "Private Transfer",
+            "desc": "Luxury vehicle service for airport pickups, city tours, and private excursions on request."
+        }
+    ],
+    "stats": [
+        {
+            "value": "48",
+            "label": "Unique suites"
+        },
+        {
+            "value": "4.5★",
+            "label": "Rating"
+        },
+        {
+            "value": "100+",
+            "label": "Years of service"
+        },
+        {
+            "value": "24h",
+            "label": "Concierge"
+        }
+    ],
+    "short_gallery": [
+        {
+            "src": "https://1drv.ms/i/c/93be31b822aa7ffb/IQS1I32TflyxS5Jo_zIvqgwmARIH5tD-xodOoCLXUDoD9rc?w=600&q=80",
+            "alt": "Restaurant",
+            "large": true
+        },
+        {
+            "src": "https://1drv.ms/i/c/93be31b822aa7ffb/IQR27LulVm6WSaABT_4axGrpAUN6gvnVn3LI8fDylS21fCI?w=600&q=80",
+            "alt": "Pool"
+        },
+        {
+            "src": "https://1drv.ms/i/c/93be31b822aa7ffb/IQTWL5LDT1eZQ7nsRUtxorhAAbb7iKGgESXtljBWWmMPxbQ?w=600&q=80",
+            "alt": "Spa"
+        },
+        {
+            "src": "https://1drv.ms/i/c/93be31b822aa7ffb/IQTMMhlHzoGQQIeiSvtWu0_NARoqIaCT9J3XKukOAVVycGs?w=600&q=80",
+            "alt": "Food"
+        },
+        {
+            "src": "https://1drv.ms/i/c/93be31b822aa7ffb/IQQDGv_doEnHRaDzGBauLifvAbqvpUrhp_wPbJWw1JuD71A?width=4240&height=2832",
+            "alt": "Lounge"
+        }
+    ]
+}
